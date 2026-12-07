@@ -1,0 +1,11 @@
+{
+  "name": "Random Game",
+  "author": "tlumko",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["library", "random"],
+    "description": "Opens a random game page from your Steam library",
+    "image": ""
+  }
+}
